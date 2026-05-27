@@ -9,6 +9,7 @@
 //      rich_text_editor: ^1.0.0
 //
 // 2. Import and use:
+
 //    import 'package:rich_text_editor/rich_text_editor.dart';
 //
 //    RichTextEditor(
